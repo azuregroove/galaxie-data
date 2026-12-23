@@ -1,0 +1,48 @@
+{
+ "bin": [
+  "desi-0.bin",
+  "desi-1.bin"
+ ],
+ "n": 11529692,
+ "skala_mly": 0.809,
+ "pole": {
+  "pos": {
+   "off": 0,
+   "len": 69178152
+  },
+  "tri": {
+   "off": 69178152,
+   "len": 11529692
+  },
+  "fog": {
+   "off": 80707844,
+   "len": 11529692
+  },
+  "z": {
+   "off": 92237536,
+   "len": 23059384
+  },
+  "delta": {
+   "off": 115296920,
+   "len": 600000
+  }
+ },
+ "pocty": {
+  "BGS": 5522353,
+  "LRG": 2079804,
+  "ELG": 2431320,
+  "QSO": 1496215
+ },
+ "fog_n": 600000,
+ "fog_mly": [
+  10,
+  2000
+ ],
+ "delta_max": 3,
+ "z_max": 6.082559931955445,
+ "r_max_mly": 27478.969204706184,
+ "kosmologie": "Planck 2018 (astropy Planck18): H0 = 67,66 km/s/Mpc, Ωm = 0,30966",
+ "zdroj": "DESI DR1 (DESI Collaboration 2025, arXiv:2503.14745): katalogy LSS v1.5 BGS_ANY, LRG, ELG_LOPnotqso a katalog kvasarů QSO_cat_iron_cumulative_v0",
+ "licence": "CC BY 4.0; This research used data obtained with the Dark Energy Spectroscopic Instrument (DESI).",
+ "poznamka_casti": "desi.bin rozdělený po 90 MB (limit GitHubu 100 MB na soubor); aplikace části spojí za sebou"
+}
